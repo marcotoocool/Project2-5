@@ -1,0 +1,304 @@
+/* layout fluid would use flexbox but i find it alot more confusing */
+
+body {
+    background-color: #F5F5F0;
+    font-family: "Segoe UI", sans-serif;
+    max-width: 1200px;
+    display: grid;
+    grid-template-areas:
+        "header header"
+         "alert alert"
+        "aside main"
+        "footer footer";
+        grid-template-columns: 250px 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        color: #2B2B2B;
+        gap: 0.5em;
+
+}
+
+/* alert box + header style */
+header {
+    grid-area: header;
+    text-align: center;
+    background-color:  #9BAE91;
+    width: 100%;
+}
+#alert {
+    grid-area: alert;
+    font-weight: bold;
+    background-color:  #FFF9C4;
+    padding: 0.5em;
+    color: #2B2B2B;
+    
+}
+
+img {
+   max-width: 100%;
+   height: auto;
+   width: 18%;
+   text-align: center;
+
+}
+/* sidebar menu style */
+aside {
+    grid-area: aside;
+    background-color: #D8DDD2;
+    padding: 1em;
+    max-width: 90%
+}
+aside ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+   
+}
+aside a {
+    text-decoration: none;
+    line-height: 4;
+    display: block;
+    color: #2B2B2B;
+    padding: 0.5em;
+    transition: all 0.3s;
+    font-weight: bold;
+
+}
+
+
+aside a:hover {
+    background-color: #5F7B61;
+    font-weight: bold;
+
+
+}
+aside a:active {
+    color:  #3E5F3B;
+
+}
+
+/* main style content */
+main {
+    grid-area: main;
+    padding: 1em;
+    background-color: #FFFDF0;
+    
+
+}
+main h2 {
+    color: #2E8B57;
+    border-bottom: 3px solid #2E8B568D;
+    padding-bottom: 0.5em;
+}
+main p {
+    font-size: 1em;
+    color: #2F4F4F;
+}
+#explorer, #floater {
+    border-radius: 2px;
+}
+.intro {
+    font-weight: bold;
+}
+#float {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+}
+#explore, #questions {
+    background-color: #F3F3E8;
+    padding: 1em;
+}
+/* donation form style */
+label {
+    display: block;
+    font-weight: bold;
+    max-width: 600px; 
+}
+input[type="submit"], input[type="reset"] {
+    width: 48%;
+    padding: 0.8em;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    color: #FFFDF0;
+    transition: background-color 0.3s;
+    margin-top: 1em;
+
+}
+input[type="reset"], input[type="submit"] {
+    background-color: #2E5B3A;
+
+}
+#form {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 600px;
+    background-color: #F3F3E8;
+    padding: 1.5em;
+    border-radius: 10px;
+    border: 3px solid #D8DDD2;
+    align-items: center;
+    box-shadow: 0 4px 12px #2B2B2B;
+
+}
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #8B4513;
+}
+    
+input[type="text"] {
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 2px solid black;
+    border-radius: 4px;
+   
+}
+#form:hover {
+    transform: scale(1.01);
+    box-shadow: 0 4px 12px #2B2B2B;
+    transition: all 0.3s ease;
+}
+select {
+    padding: 0.5em;
+    border: 1px solid black;
+    border-radius: 6px;
+    color: #2B2B2B;
+    font-size: 1em;
+    outline: none;
+}
+
+/* style for my footer */
+footer {
+    grid-area: footer;
+    text-align: center;
+    background-color: #B7AFA3;
+    width: 100%;
+    padding-top: 0.5em;
+}
+/* styles for theee gallery */
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 1em;
+  padding: 1em;
+  background-color: #F5F5F0;
+  
+
+}
+.description {
+    width: 45%;
+    margin-bottom: 1em;
+    text-align: center;
+    background-color: #FFFDF0;
+    border: 1px solid #D8DDD2;
+    font-weight: bold;
+    padding: 0.2em;
+    border-radius: 3px;
+
+
+}
+.description img {
+    width: 100%;
+    height: auto;
+    
+}
+.description:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px #2B2B2B;
+}
+/* The trails reviews section */
+
+.card {
+    background-color: #F3F3E8;
+    margin: 0.6em;
+    display: inline-block;
+    
+    
+}
+.card-img-top {
+    width: 100%;
+    height: auto;
+}
+/* adding the effect to make it look clickable more realistic */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px #2B2B2B;
+}
+.card-title {
+    color: #2E5B3A;
+    font-weight: bold;
+}
+.card-text {
+    color: #2B2B2B;
+}
+.card-footer {
+    background-color: #EAE8DC;
+}
+.col  {
+    background-color: #F3F3E8;
+    padding: 1em;
+    margin-bottom: 0.5em;
+
+}
+/* accordion style for the page i just made */
+.accordion-item {
+    background-color: #FFFDF0;
+    border: 1px solid;
+    border-radius: 10px;
+    margin-bottom: 1em;
+
+}
+.accordion-button {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    padding: 1em;
+    font-size: 1em;
+    font-weight: bold;
+}
+.accordion-button:hover {
+    background-color: #5F7B61;
+    color: #FFFDF0;
+
+}
+.accordion-body {
+    background-color: #FFFDF0;
+    color: #2B2B2B;
+    padding: 1em;
+
+    
+}
+.accordion-flush {
+    background-color: #F3F3E8;
+    border-radius: 15px;
+    padding: 1em;
+    box-shadow: 0 6px 16px #2B2B2BCC;
+
+}
+
+/* trying to add media queries  */
+@media (max-width: 768px) {
+    body {
+        grid-template-areas:
+            "header"
+            "alert"
+            "main"
+            "aside"
+            "footer";
+        grid-template-columns: 1fr;
+    
+    }
+    aside {
+        text-align: center;
+    }
+    #form {
+        flex-direction: column;
+    }
+    #gallery {
+        flex-direction: column;
+    }
+    .description, .description img {
+        width: 100%;
+    }
+}
